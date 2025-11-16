@@ -1,0 +1,28 @@
+{
+  "schemes": [
+    {
+      "name": "PM-Kisan Scheme",
+      "summary": "The Pradhan Mantri Kisan Samman Nidhi is a central sector scheme with 100% funding from the Government of India. It provides an income support of ₹6,000 per year in three equal installments to all land holding farmer families.",
+      "keywords": ["farmer", "kisan", "money", "farm", "pmkisan", "agriculture", "scheme"]
+    },
+    {
+      "name": "Ayushman Bharat",
+      "summary": "Ayushman Bharat Pradhan Mantri Jan Arogya Yojana (PM-JAY) is a national public health insurance fund of the Government of India that aims to provide free access to health insurance coverage for low income earners in the country.",
+      "keywords": ["health", "hospital", "insurance", "ayushman", "pmjay", "medical", "doctor"]
+    }
+  ],
+  "locations": [
+    {
+      "name": "Community Health Center, Sector 12",
+      "type": "hospital",
+      "address": "123, Main Road, Near Bus Stand",
+      "keywords": ["hospital", "clinic", "doctor", "health", "emergency"]
+    },
+    {
+      "name": "e-Seva Kendra (Common Service Center)",
+      "type": "csc",
+      "address": "Shop 4, Market Complex",
+      "keywords": ["csc", "service center", "aadhar", "certificate", "application"]
+    }
+  ]
+}
